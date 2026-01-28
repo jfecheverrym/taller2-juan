@@ -1,1 +1,2 @@
-Punto6-taller2-sección1
+Hola = 1
+Como_estas = 2
