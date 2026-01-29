@@ -1,8 +1,14 @@
 Hola = 1
 Como_estas = 2
 
-fact = 1
-f = 5
-for i in range(f):
-    fact = i*fact
+def factorial (fact):
+    if fact == 0:
+        fact = 1
+    else:
+        f = 1
+        for i+1 in range(fact):
+            f = i*f
+return f
+
+
 
